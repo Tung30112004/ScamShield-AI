@@ -286,11 +286,7 @@ span[data-icon] { display: inline-flex; align-items: center; justify-content: ce
   position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 4px; padding: 20px 20px 18px;
   border-radius: 16px; background: rgba(255, 255, 255, .055); border: 1px solid rgba(142, 170, 255, .2);
   backdrop-filter: blur(6px);
-  transition: transform .3s var(--ease), border-color .3s, background .3s, box-shadow .3s;
 }
-.stat::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--peri); transform: scaleY(.3); transform-origin: top; transition: transform .35s var(--ease); }
-.stat:hover { transform: translateY(-4px); border-color: rgba(142, 170, 255, .45); background: rgba(255, 255, 255, .08); box-shadow: 0 16px 36px rgba(3, 9, 33, .35); }
-.stat:hover::before { transform: scaleY(1); }
 .stat-icon { width: 36px; height: 36px; margin-bottom: 8px; border-radius: 10px; background: rgba(142, 170, 255, .14); color: var(--peri-soft); font-size: 1.1rem; }
 .stat strong { font-size: 1.75rem; font-weight: 700; line-height: 1.15; color: #fff; }
 .stat > span:last-child { font-size: .86rem; line-height: 1.45; color: rgba(214, 223, 250, .8); }

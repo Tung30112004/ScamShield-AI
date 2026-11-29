@@ -155,9 +155,7 @@ function renderLayout() {
       <nav class="f-col" aria-labelledby="fInfo">
         <h2 class="f-title" id="fInfo" data-i18n="footerInfo"></h2>
         <ul>
-          <li><a href="${home}#hoat-dong" data-i18n="footerHow"></a></li>
           <li><a href="${home}#yeu-to" data-i18n="footerExam"></a></li>
-          <li><a href="${home}#khi-nao" data-i18n="footerWhen"></a></li>
         </ul>
       </nav>
       <div class="f-col f-notes">
